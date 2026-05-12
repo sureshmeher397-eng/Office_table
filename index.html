@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Office Time Table</title>
+    <style>
+        #table{ align-items: center;
+            margin :auto;
+            background-image: url("image.png");
+        }
+            
+
+        
+        #table_row{
+            background-color:rgba(140, 68, 67, 0.689);
+
+        }
+        .tablerow{
+          background-color :rgba(118, 140, 67, 0.5);
+          align-items:center;
+
+        }
+        #row_span{
+            background-image: url(lunch.png);
+            text-justify: center;
+            
+
+        }
+        #holiday{
+            text-align: center;
+            font-weight : bold;
+            color:rgb(236, 237, 238)
+        }
+
+    </style>
+</head>
+<body>
+    <table  border="1px" " id = "table">
+        <tr id = "table_row">
+            <th>Day</th>
+            <th>9-10AM</th>
+            <th>10-11AM</th>
+            <th>11-12PM</th>
+            <th>12-1PM</th>
+            <th>1-2PM</th>
+        </tr>
+
+        <tr class = "tablerow">
+            <td>Monday</td>
+            <td rowspan = "2">meeting</td>
+            <td>desk 1</td>
+            <td>site visit</td>
+            <td rowspan = "6"; id = "row_span">lunch</td>
+            <td>report</td>
+        </tr>
+        <tr class = "tablerow" >
+            <td>Tuesday</td>
+            <td>desk 5</td>
+            <td>clint review</td>
+            
+            <td>site visit</td>
+        </tr>
+
+        <tr class = "tablerow">
+            <td>Wednusday</td>
+            <td rowspan = "2">report</td>
+            <td>meeting</td>
+            <td>desk 3</td>
+            
+            <td>site visit</td>
+        </tr>
+
+        <tr class = "tablerow">
+            <td>thursday</td>
+            <td colspan = "2">joint meeting</td>
+            
+            <td>desk4</td>
+        </tr>
+         <tr class = "tablerow">
+            <td>monday</td>
+            <td rowspan = "2">meeting</td>
+            <td>desk 1</td>
+            <td>site visit</td>
+            
+            <td>report</td>
+        </tr>
+        <tr class = "tablerow">
+            <td>Tuesday</td>
+            <td>desk 5</td>
+            <td>clint review</td>
+            <td>site visit</td>
+        </tr>
+        <tr>
+            <td>Sunday</td>
+            <td colspan = "5" id = "holiday">Holiday</td>
+        </tr>
+    </table>
+    
+</body>
+</html>
